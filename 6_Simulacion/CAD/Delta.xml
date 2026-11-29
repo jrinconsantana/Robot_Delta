@@ -1,0 +1,666 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<SimscapeMultibodyImportXML version="2.0" xmlns="urn:mathworks:SimscapeMultibody:import" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+<Created by="" on="11/07/26||14:41:27" using="Simscape Multibody Link Version 7.4" from="SolidWorks 33.5.0"/>
+<ModelUnits mass="kilogram" length="millimeter"/>
+<DataUnits mass="kilogram" length="meter"/>
+<RootAssembly name="Delta" uid="Delta" version="161">
+<AssemblyFile name="Delta.SLDASM" type="SolidWorks Assembly"/>
+<InstanceTree>
+<Instance name="Cruceta-2" uid="Cruceta-2" entityUid="Cruceta*:*Predeterminado">
+<Transform>
+<Rotation>0 -0.80547138227593151 0.59263467020964966 1 0 0 0 0.59263467020964966 0.80547138227593151</Rotation>
+<Translation>0.050000000000000003 0 -0.55000000000000004</Translation>
+</Transform>
+</Instance>
+<Instance name="Plataforma-1" uid="Plataforma-1" entityUid="Plataforma*:*Predeterminado">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>0 0 -0.55000000000000004</Translation>
+</Transform>
+</Instance>
+<Instance name="Brazo-1" uid="Brazo-1" entityUid="Brazo*:*Predeterminado">
+<Transform>
+<Rotation>0.90379627446122945 -0.42796295899295073 0 0 0 1 -0.42796295899295073 -0.90379627446122945 0</Rotation>
+<Translation>0.26297453430765366 0 -0.053495369874118841</Translation>
+</Transform>
+</Instance>
+<Instance name="Cruceta-1" uid="Cruceta-1" entityUid="Cruceta*:*Predeterminado">
+<Transform>
+<Rotation>0 -0.80547138227593151 0.59263467020964966 1 0 0 0 0.59263467020964966 0.80547138227593151</Rotation>
+<Translation>0.37594906861530736 0 -0.10699073974823768</Translation>
+</Transform>
+</Instance>
+<Instance name="Antebrazo-1" uid="Antebrazo-1" entityUid="Antebrazo*:*Predeterminado">
+<Transform>
+<Rotation>-0.59263467020964966 -0.80547138227593151 0 0 0 1 -0.80547138227593151 0.59263467020964966 0</Rotation>
+<Translation>0.21297453430765367 0 -0.32849536987411887</Translation>
+</Transform>
+</Instance>
+<Instance name="Base-1" uid="Base-1" grounded="true" entityUid="Base*:*Predeterminado">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>0 0 0</Translation>
+</Transform>
+</Instance>
+<Instance name="Cruceta-6" uid="Cruceta-6" entityUid="Cruceta*:*Predeterminado">
+<Transform>
+<Rotation>0.86602540378443849 0.40273569113796598 -0.29631733510482516 -0.50000000000000044 0.69755867907232327 -0.51323667956496943 0 0.59263467020964977 0.8054713822759314</Rotation>
+<Translation>-0.025000000000000022 -0.043301270189221926 -0.55000000000000004</Translation>
+</Transform>
+</Instance>
+<Instance name="Brazo-2" uid="Brazo-2" entityUid="Brazo*:*Predeterminado">
+<Transform>
+<Rotation>-0.45189813723061451 0.21398147949647528 -0.86602540378443882 0.78271053352915776 -0.37062679436665336 -0.49999999999999983 -0.42796295899295073 -0.90379627446122945 0</Rotation>
+<Translation>-0.13148726715382678 0.22774262725881053 -0.053495369874118841</Translation>
+</Transform>
+</Instance>
+<Instance name="Cruceta-4" uid="Cruceta-4" entityUid="Cruceta*:*Predeterminado">
+<Transform>
+<Rotation>-0.86602540378443882 0.40273569113796559 -0.29631733510482478 -0.49999999999999983 -0.69755867907232361 0.51323667956496966 0 0.59263467020964966 0.80547138227593151</Rotation>
+<Translation>-0.024999999999999991 0.04330127018922194 -0.55000000000000004</Translation>
+</Transform>
+</Instance>
+<Instance name="Brazo-3" uid="Brazo-3" entityUid="Brazo*:*Predeterminado">
+<Transform>
+<Rotation>-0.45189813723061512 0.2139814794964755 0.86602540378443849 -0.78271053352915754 0.37062679436665319 -0.50000000000000044 -0.42796295899295073 -0.90379627446122945 0</Rotation>
+<Translation>-0.13148726715382697 -0.22774262725881045 -0.053495369874118841</Translation>
+</Transform>
+</Instance>
+<Instance name="Antebrazo-3" uid="Antebrazo-3" entityUid="Antebrazo*:*Predeterminado">
+<Transform>
+<Rotation>0.29631733510482511 0.40273569113796598 0.8660254037844386 0.51323667956496943 0.69755867907232327 -0.50000000000000044 -0.80547138227593151 0.59263467020964977 0</Rotation>
+<Translation>-0.10648726715382693 -0.18444135706958853 -0.32849536987411887</Translation>
+</Transform>
+</Instance>
+<Instance name="Cruceta-3" uid="Cruceta-3" entityUid="Cruceta*:*Predeterminado">
+<Transform>
+<Rotation>-0.86602540378443882 0.40273569113796559 -0.29631733510482478 -0.49999999999999983 -0.69755867907232361 0.51323667956496966 0 0.59263467020964966 0.80547138227593151</Rotation>
+<Translation>-0.1879745343076536 0.32558144394995525 -0.10699073974823768</Translation>
+</Transform>
+</Instance>
+<Instance name="Antebrazo-2" uid="Antebrazo-2" entityUid="Antebrazo*:*Predeterminado">
+<Transform>
+<Rotation>0.29631733510482472 0.40273569113796559 -0.86602540378443882 -0.51323667956496966 -0.69755867907232361 -0.49999999999999978 -0.80547138227593151 0.59263467020964966 0</Rotation>
+<Translation>-0.1064872671538268 0.18444135706958859 -0.32849536987411887</Translation>
+</Transform>
+</Instance>
+<Instance name="Cruceta-5" uid="Cruceta-5" entityUid="Cruceta*:*Predeterminado">
+<Transform>
+<Rotation>0.86602540378443849 0.40273569113796598 -0.29631733510482516 -0.50000000000000044 0.69755867907232327 -0.51323667956496943 0 0.59263467020964977 0.8054713822759314</Rotation>
+<Translation>-0.18797453430765385 -0.32558144394995514 -0.10699073974823768</Translation>
+</Transform>
+</Instance>
+</InstanceTree>
+<Constraints>
+<Coincident name="Coincidente1">
+<ConstraintGeometry geomType="line">
+<InstancePath>
+<Uid>Base-1</Uid>
+</InstancePath>
+<Position>0.14999999999999999 -0.040000000000000001 0</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="line">
+<InstancePath>
+<Uid>Brazo-1</Uid>
+</InstancePath>
+<Position>-0.125 0 -0.029999999999999999</Position>
+<Axis>0 0 1</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Coincident name="Coincidente2">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Base-1</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Brazo-1</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+<Axis>0 0 1</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Coincident name="Coincidente3">
+<ConstraintGeometry geomType="line">
+<InstancePath>
+<Uid>Brazo-1</Uid>
+</InstancePath>
+<Position>0.12500000000000006 0 -0.029999999999999999</Position>
+<Axis>0 0 1</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="line">
+<InstancePath>
+<Uid>Cruceta-1</Uid>
+</InstancePath>
+<Position>-0.02 0 0</Position>
+<Axis>1 0 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Coincident name="Coincidente4">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Brazo-1</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+<Axis>0 0 1</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Cruceta-1</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+<Axis>1 0 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Coincident name="Coincidente5">
+<ConstraintGeometry geomType="line">
+<InstancePath>
+<Uid>Cruceta-1</Uid>
+</InstancePath>
+<Position>0 -0.020000000000000073 0</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="line">
+<InstancePath>
+<Uid>Antebrazo-1</Uid>
+</InstancePath>
+<Position>-0.27500000000000002 -0.020000000000000018 0</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Coincident name="Coincidente6">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Cruceta-1</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Antebrazo-1</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Coincident name="Coincidente7">
+<ConstraintGeometry geomType="line">
+<InstancePath>
+<Uid>Antebrazo-1</Uid>
+</InstancePath>
+<Position>0.27499999999999991 -0.019999999999999962 0</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="line">
+<InstancePath>
+<Uid>Cruceta-2</Uid>
+</InstancePath>
+<Position>0 -0.020000000000000018 0</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Coincident name="Coincidente8">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Antebrazo-1</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Cruceta-2</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Coincident name="Coincidente9">
+<ConstraintGeometry geomType="line">
+<InstancePath>
+<Uid>Plataforma-1</Uid>
+</InstancePath>
+<Position>0.050000000000000003 -0.025000000000000001 0</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="line">
+<InstancePath>
+<Uid>Cruceta-2</Uid>
+</InstancePath>
+<Position>-0.02 0 0</Position>
+<Axis>1 0 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Coincident name="Coincidente10">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Plataforma-1</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Cruceta-2</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+<Axis>1 0 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Coincident name="Coincidente11">
+<ConstraintGeometry geomType="line">
+<InstancePath>
+<Uid>Base-1</Uid>
+</InstancePath>
+<Position>-0.040358983848622423 0.1499038105676658 0</Position>
+<Axis>-0.86602540378443882 -0.49999999999999983 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="line">
+<InstancePath>
+<Uid>Brazo-2</Uid>
+</InstancePath>
+<Position>-0.12499999999999997 0 -0.030000000000000006</Position>
+<Axis>-1.1102230246251565e-16 0 1.0000000000000002</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Coincident name="Coincidente12">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Base-1</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+<Axis>-0.86602540378443871 -0.49999999999999978 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Brazo-2</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+<Axis>-1.1102230246251565e-16 0 1.0000000000000002</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Coincident name="Coincidente13">
+<ConstraintGeometry geomType="line">
+<InstancePath>
+<Uid>Brazo-2</Uid>
+</InstancePath>
+<Position>0.12500000000000006 0 -0.030000000000000041</Position>
+<Axis>-1.1102230246251565e-16 0 1.0000000000000002</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="line">
+<InstancePath>
+<Uid>Cruceta-3</Uid>
+</InstancePath>
+<Position>-0.01999999999999999 0 0</Position>
+<Axis>1.0000000000000002 0 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Coincident name="Coincidente14">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Brazo-2</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+<Axis>-1.1102230246251565e-16 0 1.0000000000000002</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Cruceta-3</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+<Axis>1.0000000000000002 0 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Coincident name="Coincidente15">
+<ConstraintGeometry geomType="line">
+<InstancePath>
+<Uid>Cruceta-3</Uid>
+</InstancePath>
+<Position>0 -0.020000000000000073 0</Position>
+<Axis>0 1 -1.1102230246251565e-16</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="line">
+<InstancePath>
+<Uid>Antebrazo-2</Uid>
+</InstancePath>
+<Position>-0.27500000000000013 -0.020000000000000073 0</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Coincident name="Coincidente16">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Cruceta-3</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+<Axis>0 1 -1.1102230246251565e-16</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Antebrazo-2</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Coincident name="Coincidente17">
+<ConstraintGeometry geomType="line">
+<InstancePath>
+<Uid>Antebrazo-2</Uid>
+</InstancePath>
+<Position>0.27499999999999991 -0.019999999999999962 0</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="line">
+<InstancePath>
+<Uid>Cruceta-4</Uid>
+</InstancePath>
+<Position>0 -0.020000000000000018 0</Position>
+<Axis>0 1 -1.1102230246251565e-16</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Coincident name="Coincidente18">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Antebrazo-2</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Cruceta-4</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+<Axis>0 1 -1.1102230246251565e-16</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Coincident name="Coincidente19">
+<ConstraintGeometry geomType="line">
+<InstancePath>
+<Uid>Plataforma-1</Uid>
+</InstancePath>
+<Position>-0.0033493649053890212 0.055801270189221937 0</Position>
+<Axis>-0.86602540378443882 -0.49999999999999989 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="line">
+<InstancePath>
+<Uid>Cruceta-4</Uid>
+</InstancePath>
+<Position>-0.02 0 0</Position>
+<Axis>1.0000000000000002 0 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Coincident name="Coincidente20">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Plataforma-1</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+<Axis>-0.86602540378443871 -0.49999999999999978 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Cruceta-4</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+<Axis>1.0000000000000002 0 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Coincident name="Coincidente21">
+<ConstraintGeometry geomType="line">
+<InstancePath>
+<Uid>Base-1</Uid>
+</InstancePath>
+<Position>-0.10964101615137761 -0.10990381056766574 0</Position>
+<Axis>0.86602540378443849 -0.50000000000000033 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="line">
+<InstancePath>
+<Uid>Brazo-3</Uid>
+</InstancePath>
+<Position>-0.125 0 -0.03000000000000002</Position>
+<Axis>0 0 1</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Coincident name="Coincidente22">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Base-1</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+<Axis>0.86602540378443837 -0.50000000000000044 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Brazo-3</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+<Axis>0 0 1</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Coincident name="Coincidente23">
+<ConstraintGeometry geomType="line">
+<InstancePath>
+<Uid>Brazo-3</Uid>
+</InstancePath>
+<Position>0.12500000000000011 0 -0.029999999999999985</Position>
+<Axis>0 0 1</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="line">
+<InstancePath>
+<Uid>Cruceta-5</Uid>
+</InstancePath>
+<Position>-0.01999999999999999 0 0</Position>
+<Axis>1 0 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Coincident name="Coincidente24">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Brazo-3</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+<Axis>0 0 1</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Cruceta-5</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+<Axis>1 0 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Coincident name="Coincidente25">
+<ConstraintGeometry geomType="line">
+<InstancePath>
+<Uid>Cruceta-5</Uid>
+</InstancePath>
+<Position>0 -0.020000000000000073 0</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="line">
+<InstancePath>
+<Uid>Antebrazo-3</Uid>
+</InstancePath>
+<Position>-0.27500000000000008 -0.020000000000000073 0</Position>
+<Axis>-1.1102230246251565e-16 1 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Coincident name="Coincidente26">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Cruceta-5</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Antebrazo-3</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+<Axis>-1.1102230246251565e-16 1 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Coincident name="Coincidente27">
+<ConstraintGeometry geomType="line">
+<InstancePath>
+<Uid>Antebrazo-3</Uid>
+</InstancePath>
+<Position>0.27499999999999997 -0.020000000000000018 0</Position>
+<Axis>-1.1102230246251565e-16 1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="line">
+<InstancePath>
+<Uid>Cruceta-6</Uid>
+</InstancePath>
+<Position>0 -0.019999999999999962 0</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Coincident name="Coincidente28">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Antebrazo-3</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+<Axis>-1.1102230246251565e-16 1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Cruceta-6</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Coincident name="Coincidente29">
+<ConstraintGeometry geomType="line">
+<InstancePath>
+<Uid>Plataforma-1</Uid>
+</InstancePath>
+<Position>-0.046650635094610982 -0.030801270189221915 0</Position>
+<Axis>0.86602540378443837 -0.50000000000000044 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="line">
+<InstancePath>
+<Uid>Cruceta-6</Uid>
+</InstancePath>
+<Position>-0.020000000000000011 0 0</Position>
+<Axis>1 0 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Coincident name="Coincidente30">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Plataforma-1</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+<Axis>0.86602540378443837 -0.50000000000000056 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Cruceta-6</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+<Axis>1 0 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+</Constraints>
+</RootAssembly>
+<Assemblies>
+</Assemblies>
+<Parts>
+<Part name="Antebrazo" uid="Antebrazo*:*Predeterminado" version="130">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="Antebrazo.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.085186482721529455</Mass>
+<CenterOfMass>2.9162164031289596e-07 1.2386797561059118e-08 -5.8881998341058639e-09</CenterOfMass>
+<Inertia>2.4686896849509838e-06 0.0027417920691124244 0.0027419087593235887 -3.00510413129811e-11 -1.3227359793448692e-09 7.4945253485747291e-11</Inertia>
+</MassProperties>
+<GeometryFile name="Antebrazo_Predeterminado_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.8666666666666667" g="0.90980392156862744" b="1" a="1"/>
+<Diffuse r="0.8666666666666667" g="0.90980392156862744" b="1" a="1"/>
+<Specular r="0.43333333333333335" g="0.45490196078431372" b="0.5" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="Base" uid="Base*:*Predeterminado" version="145">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="Base.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>6.8956299356533703</Mass>
+<CenterOfMass>0 0 0.025005973970844073</CenterOfMass>
+<Inertia>0.087114050211754196 0.087114050211754196 0.16855278611281158 0 0 0</Inertia>
+</MassProperties>
+<GeometryFile name="Base_Predeterminado_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.8666666666666667" g="0.90980392156862744" b="1" a="1"/>
+<Diffuse r="0.8666666666666667" g="0.90980392156862744" b="1" a="1"/>
+<Specular r="0.43333333333333335" g="0.45490196078431372" b="0.5" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="Brazo" uid="Brazo*:*Predeterminado" version="142">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="Brazo.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.19579535759046476</Mass>
+<CenterOfMass>-0.023210840924603279 0 0</CenterOfMass>
+<Inertia>1.5393766884112691e-05 0.001563168624210908 0.0015601405942227784 0 0 0</Inertia>
+</MassProperties>
+<GeometryFile name="Brazo_Predeterminado_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.8666666666666667" g="0.90980392156862744" b="1" a="1"/>
+<Diffuse r="0.8666666666666667" g="0.90980392156862744" b="1" a="1"/>
+<Specular r="0.43333333333333335" g="0.45490196078431372" b="0.5" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="Cruceta" uid="Cruceta*:*Predeterminado" version="134">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="Cruceta.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.012979489506809373</Mass>
+<CenterOfMass>0 0 0</CenterOfMass>
+<Inertia>2.6498542821282098e-07 7.9235547635224456e-07 9.7399026845108991e-07 0 0 0</Inertia>
+</MassProperties>
+<GeometryFile name="Cruceta_Predeterminado_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.77647058823529413" g="0.75686274509803919" b="0.73725490196078436" a="1"/>
+<Diffuse r="0.77647058823529413" g="0.75686274509803919" b="0.73725490196078436" a="1"/>
+<Specular r="0.54352941176470582" g="0.52980392156862743" b="0.51607843137254905" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="Plataforma" uid="Plataforma*:*Predeterminado" version="145">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="Plataforma.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.15403736974118515</Mass>
+<CenterOfMass>0 0 0</CenterOfMass>
+<Inertia>8.701327778716827e-05 8.7013277787168311e-05 0.0001693037588786502 0 0 0</Inertia>
+</MassProperties>
+<GeometryFile name="Plataforma_Predeterminado_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.8666666666666667" g="0.90980392156862744" b="1" a="1"/>
+<Diffuse r="0.8666666666666667" g="0.90980392156862744" b="1" a="1"/>
+<Specular r="0.43333333333333335" g="0.45490196078431372" b="0.5" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+</Parts>
+</SimscapeMultibodyImportXML>

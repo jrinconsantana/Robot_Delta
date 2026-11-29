@@ -1,0 +1,31 @@
+# MATLAB / Simulink
+*.asv
+*.autosave
+*.slxc
+*.mexw64
+slprj/
+sccprj/
+codegen/
+*.mat~
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# LaTeX
+*.aux
+*.log
+*.out
+*.synctex.gz
+*.toc
+*.bbl
+*.blg
+
+# SolidWorks (archivos temporales y de bloqueo)
+~$*
+
+# Sistema
+Thumbs.db
+desktop.ini
+.DS_Store
